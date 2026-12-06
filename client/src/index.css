@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px); }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: Fredoka, "Noto Sans Telugu", "Noto Sans Devanagari", "Noto Sans Kannada", system-ui, sans-serif;
+  color: #3B2A5A;
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+canvas { touch-action: none; display: block; }
+.scroll-hide { scrollbar-width: none; }
+.scroll-hide::-webkit-scrollbar { display: none; }
+.reduced * { animation-duration: .001s !important; transition-duration: .001s !important; }
+:focus-visible { outline: 4px solid #3B2A5A; outline-offset: 2px; }

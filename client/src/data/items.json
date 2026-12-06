@@ -1,0 +1,2666 @@
+{
+ "categories": [
+  {
+   "id": "garden",
+   "name": "Garden",
+   "emoji": "🌳",
+   "color": "#7ED957"
+  },
+  {
+   "id": "house",
+   "name": "House",
+   "emoji": "🏠",
+   "color": "#FFB347"
+  },
+  {
+   "id": "farm",
+   "name": "Farm Land",
+   "emoji": "🌾",
+   "color": "#F2D14B"
+  },
+  {
+   "id": "school",
+   "name": "School",
+   "emoji": "🏫",
+   "color": "#6CB8FF"
+  },
+  {
+   "id": "temple",
+   "name": "Temple",
+   "emoji": "🛕",
+   "color": "#FF8FA3"
+  }
+ ],
+ "items": [
+  {
+   "id": "swing",
+   "name": "Swing",
+   "category": "garden",
+   "icon": "swing.svg",
+   "emoji": "🪢",
+   "model": "swing.glb",
+   "animation": "swing",
+   "sound": "swing.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "baby-swing",
+   "name": "Baby Swing",
+   "category": "garden",
+   "icon": "baby-swing.svg",
+   "emoji": "🪢",
+   "model": "baby-swing.glb",
+   "animation": "swing",
+   "sound": "baby-swing.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "double-swing",
+   "name": "Double Swing",
+   "category": "garden",
+   "icon": "double-swing.svg",
+   "emoji": "🪢",
+   "model": "double-swing.glb",
+   "animation": "swing",
+   "sound": "double-swing.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "slide",
+   "name": "Slide",
+   "category": "garden",
+   "icon": "slide.svg",
+   "emoji": "🛝",
+   "model": "slide.glb",
+   "animation": "slide",
+   "sound": "slide.mp3",
+   "dollAnchor": "top",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "spiral-slide",
+   "name": "Spiral Slide",
+   "category": "garden",
+   "icon": "spiral-slide.svg",
+   "emoji": "🛝",
+   "model": "spiral-slide.glb",
+   "animation": "slide",
+   "sound": "spiral-slide.mp3",
+   "dollAnchor": "top",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "see-saw",
+   "name": "See-Saw",
+   "category": "garden",
+   "icon": "see-saw.svg",
+   "emoji": "⚖️",
+   "model": "see-saw.glb",
+   "animation": "seesaw",
+   "sound": "see-saw.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "merry-go-round",
+   "name": "Merry-Go-Round",
+   "category": "garden",
+   "icon": "merry-go-round.svg",
+   "emoji": "🎠",
+   "model": "merry-go-round.glb",
+   "animation": "spin",
+   "sound": "merry-go-round.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "climbing-frame",
+   "name": "Climbing Frame",
+   "category": "garden",
+   "icon": "climbing-frame.svg",
+   "emoji": "🧗",
+   "model": "climbing-frame.glb",
+   "animation": "climb",
+   "sound": "climbing-frame.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "climbing-net",
+   "name": "Climbing Net",
+   "category": "garden",
+   "icon": "climbing-net.svg",
+   "emoji": "🧗",
+   "model": "climbing-net.glb",
+   "animation": "climb",
+   "sound": "climbing-net.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "monkey-bars",
+   "name": "Monkey Bars",
+   "category": "garden",
+   "icon": "monkey-bars.svg",
+   "emoji": "🧗",
+   "model": "monkey-bars.glb",
+   "animation": "climb",
+   "sound": "monkey-bars.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "jungle-gym",
+   "name": "Jungle Gym",
+   "category": "garden",
+   "icon": "jungle-gym.svg",
+   "emoji": "🧗",
+   "model": "jungle-gym.glb",
+   "animation": "climb",
+   "sound": "jungle-gym.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "sand-pit",
+   "name": "Sand Pit",
+   "category": "garden",
+   "icon": "sand-pit.svg",
+   "emoji": "🏖️",
+   "model": "sand-pit.glb",
+   "animation": "dig_sand",
+   "sound": "sand-pit.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "sand-play-set",
+   "name": "Sand Play Set",
+   "category": "garden",
+   "icon": "sand-play-set.svg",
+   "emoji": "🏖️",
+   "model": "sand-play-set.glb",
+   "animation": "dig_sand",
+   "sound": "sand-play-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "kids-playhouse",
+   "name": "Kids' Playhouse",
+   "category": "garden",
+   "icon": "kids-playhouse.svg",
+   "emoji": "🎈",
+   "model": "kids-playhouse.glb",
+   "animation": "happy_jump",
+   "sound": "kids-playhouse.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "tunnel",
+   "name": "Tunnel",
+   "category": "garden",
+   "icon": "tunnel.svg",
+   "emoji": "🕳️",
+   "model": "tunnel.glb",
+   "animation": "crawl",
+   "sound": "tunnel.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "crawl-tunnel",
+   "name": "Crawl Tunnel",
+   "category": "garden",
+   "icon": "crawl-tunnel.svg",
+   "emoji": "🕳️",
+   "model": "crawl-tunnel.glb",
+   "animation": "crawl",
+   "sound": "crawl-tunnel.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "balance-beam",
+   "name": "Balance Beam",
+   "category": "garden",
+   "icon": "balance-beam.svg",
+   "emoji": "🤸",
+   "model": "balance-beam.glb",
+   "animation": "balance",
+   "sound": "balance-beam.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "stepping-stones",
+   "name": "Stepping Stones",
+   "category": "garden",
+   "icon": "stepping-stones.svg",
+   "emoji": "🤸",
+   "model": "stepping-stones.glb",
+   "animation": "balance",
+   "sound": "stepping-stones.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "spring-rider",
+   "name": "Spring Rider",
+   "category": "garden",
+   "icon": "spring-rider.svg",
+   "emoji": "🐴",
+   "model": "spring-rider.glb",
+   "animation": "rock",
+   "sound": "spring-rider.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "rocking-horse",
+   "name": "Rocking Horse",
+   "category": "garden",
+   "icon": "rocking-horse.svg",
+   "emoji": "🐴",
+   "model": "rocking-horse.glb",
+   "animation": "rock",
+   "sound": "rocking-horse.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "trampoline",
+   "name": "Trampoline",
+   "category": "garden",
+   "icon": "trampoline.svg",
+   "emoji": "🤾",
+   "model": "trampoline.glb",
+   "animation": "jump",
+   "sound": "trampoline.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "kids-outdoor-tent",
+   "name": "Kids' Outdoor Tent",
+   "category": "garden",
+   "icon": "kids-outdoor-tent.svg",
+   "emoji": "⛺",
+   "model": "kids-outdoor-tent.glb",
+   "animation": "happy_jump",
+   "sound": "kids-outdoor-tent.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "toy-car",
+   "name": "Toy Car / Ride-On Car",
+   "category": "garden",
+   "icon": "toy-car.svg",
+   "emoji": "🚗",
+   "model": "toy-car.glb",
+   "animation": "ride",
+   "sound": "toy-car.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "kids-bicycle",
+   "name": "Kids' Bicycle",
+   "category": "garden",
+   "icon": "kids-bicycle.svg",
+   "emoji": "🚲",
+   "model": "kids-bicycle.glb",
+   "animation": "ride",
+   "sound": "kids-bicycle.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "kids-scooter",
+   "name": "Kids' Scooter",
+   "category": "garden",
+   "icon": "kids-scooter.svg",
+   "emoji": "🛴",
+   "model": "kids-scooter.glb",
+   "animation": "ride",
+   "sound": "kids-scooter.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "football",
+   "name": "Football",
+   "category": "garden",
+   "icon": "football.svg",
+   "emoji": "⚽",
+   "model": "football.glb",
+   "animation": "kick_ball",
+   "sound": "football.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "basketball-hoop",
+   "name": "Basketball Hoop",
+   "category": "garden",
+   "icon": "basketball-hoop.svg",
+   "emoji": "🏀",
+   "model": "basketball-hoop.glb",
+   "animation": "throw",
+   "sound": "basketball-hoop.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "cricket-set",
+   "name": "Cricket Set",
+   "category": "garden",
+   "icon": "cricket-set.svg",
+   "emoji": "🏏",
+   "model": "cricket-set.glb",
+   "animation": "bat_ball",
+   "sound": "cricket-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "badminton-set",
+   "name": "Badminton Set",
+   "category": "garden",
+   "icon": "badminton-set.svg",
+   "emoji": "🏸",
+   "model": "badminton-set.glb",
+   "animation": "bat_ball",
+   "sound": "badminton-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "frisbee",
+   "name": "Frisbee",
+   "category": "garden",
+   "icon": "frisbee.svg",
+   "emoji": "🥏",
+   "model": "frisbee.glb",
+   "animation": "throw",
+   "sound": "frisbee.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "skipping-rope",
+   "name": "Skipping Rope",
+   "category": "garden",
+   "icon": "skipping-rope.svg",
+   "emoji": "🤾",
+   "model": "skipping-rope.glb",
+   "animation": "jump",
+   "sound": "skipping-rope.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "hula-hoop",
+   "name": "Hula Hoop",
+   "category": "garden",
+   "icon": "hula-hoop.svg",
+   "emoji": "🤾",
+   "model": "hula-hoop.glb",
+   "animation": "jump",
+   "sound": "hula-hoop.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "flying-disc",
+   "name": "Flying Disc",
+   "category": "garden",
+   "icon": "flying-disc.svg",
+   "emoji": "🥏",
+   "model": "flying-disc.glb",
+   "animation": "throw",
+   "sound": "flying-disc.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "outdoor-bowling-set",
+   "name": "Outdoor Bowling Set",
+   "category": "garden",
+   "icon": "outdoor-bowling-set.svg",
+   "emoji": "🎳",
+   "model": "outdoor-bowling-set.glb",
+   "animation": "throw",
+   "sound": "outdoor-bowling-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "ring-toss-game",
+   "name": "Ring Toss Game",
+   "category": "garden",
+   "icon": "ring-toss-game.svg",
+   "emoji": "🎯",
+   "model": "ring-toss-game.glb",
+   "animation": "throw",
+   "sound": "ring-toss-game.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "ball-pool",
+   "name": "Ball Pool",
+   "category": "garden",
+   "icon": "ball-pool.svg",
+   "emoji": "🏀",
+   "model": "ball-pool.glb",
+   "animation": "throw",
+   "sound": "ball-pool.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "water-play-table",
+   "name": "Water Play Table",
+   "category": "garden",
+   "icon": "water-play-table.svg",
+   "emoji": "💦",
+   "model": "water-play-table.glb",
+   "animation": "run",
+   "sound": "water-play-table.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "active"
+   ]
+  },
+  {
+   "id": "outdoor-activity-table",
+   "name": "Outdoor Activity Table",
+   "category": "garden",
+   "icon": "outdoor-activity-table.svg",
+   "emoji": "🎈",
+   "model": "outdoor-activity-table.glb",
+   "animation": "happy_jump",
+   "sound": "outdoor-activity-table.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "kids-picnic-table",
+   "name": "Kids Picnic Table",
+   "category": "garden",
+   "icon": "kids-picnic-table.svg",
+   "emoji": "🧺",
+   "model": "kids-picnic-table.glb",
+   "animation": "happy_jump",
+   "sound": "kids-picnic-table.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "garden-play-station",
+   "name": "Garden Play Station",
+   "category": "garden",
+   "icon": "garden-play-station.svg",
+   "emoji": "🌳",
+   "model": "garden-play-station.glb",
+   "animation": "happy_jump",
+   "sound": "garden-play-station.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "building-blocks",
+   "name": "Building Blocks",
+   "category": "house",
+   "icon": "building-blocks.svg",
+   "emoji": "🧱",
+   "model": "building-blocks.glb",
+   "animation": "build_blocks",
+   "sound": "building-blocks.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "lego-blocks",
+   "name": "LEGO Blocks",
+   "category": "house",
+   "icon": "lego-blocks.svg",
+   "emoji": "🧱",
+   "model": "lego-blocks.glb",
+   "animation": "build_blocks",
+   "sound": "lego-blocks.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "magnetic-blocks",
+   "name": "Magnetic Blocks",
+   "category": "house",
+   "icon": "magnetic-blocks.svg",
+   "emoji": "🧱",
+   "model": "magnetic-blocks.glb",
+   "animation": "build_blocks",
+   "sound": "magnetic-blocks.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-cars",
+   "name": "Toy Cars",
+   "category": "house",
+   "icon": "toy-cars.svg",
+   "emoji": "🚗",
+   "model": "toy-cars.glb",
+   "animation": "ride",
+   "sound": "toy-cars.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "indoor",
+    "active"
+   ]
+  },
+  {
+   "id": "toy-trains",
+   "name": "Toy Trains",
+   "category": "house",
+   "icon": "toy-trains.svg",
+   "emoji": "🚂",
+   "model": "toy-trains.glb",
+   "animation": "ride",
+   "sound": "toy-trains.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "indoor",
+    "active"
+   ]
+  },
+  {
+   "id": "remote-control-cars",
+   "name": "Remote Control Cars",
+   "category": "house",
+   "icon": "remote-control-cars.svg",
+   "emoji": "🚗",
+   "model": "remote-control-cars.glb",
+   "animation": "hug_toy",
+   "sound": "remote-control-cars.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "dolls",
+   "name": "Dolls",
+   "category": "house",
+   "icon": "dolls.svg",
+   "emoji": "🧸",
+   "model": "dolls.glb",
+   "animation": "hug_toy",
+   "sound": "dolls.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "doll-house",
+   "name": "Doll House",
+   "category": "house",
+   "icon": "doll-house.svg",
+   "emoji": "🧱",
+   "model": "doll-house.glb",
+   "animation": "build_blocks",
+   "sound": "doll-house.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "teddy-bear",
+   "name": "Teddy Bear",
+   "category": "house",
+   "icon": "teddy-bear.svg",
+   "emoji": "🧸",
+   "model": "teddy-bear.glb",
+   "animation": "hug_toy",
+   "sound": "teddy-bear.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "soft-toys",
+   "name": "Soft Toys",
+   "category": "house",
+   "icon": "soft-toys.svg",
+   "emoji": "🧸",
+   "model": "soft-toys.glb",
+   "animation": "hug_toy",
+   "sound": "soft-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "action-figures",
+   "name": "Action Figures",
+   "category": "house",
+   "icon": "action-figures.svg",
+   "emoji": "🧸",
+   "model": "action-figures.glb",
+   "animation": "hug_toy",
+   "sound": "action-figures.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-kitchen-set",
+   "name": "Toy Kitchen Set",
+   "category": "house",
+   "icon": "toy-kitchen-set.svg",
+   "emoji": "🍳",
+   "model": "toy-kitchen-set.glb",
+   "animation": "build_blocks",
+   "sound": "toy-kitchen-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-doctor-set",
+   "name": "Toy Doctor Set",
+   "category": "house",
+   "icon": "toy-doctor-set.svg",
+   "emoji": "🩺",
+   "model": "toy-doctor-set.glb",
+   "animation": "build_blocks",
+   "sound": "toy-doctor-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-tool-set",
+   "name": "Toy Tool Set",
+   "category": "house",
+   "icon": "toy-tool-set.svg",
+   "emoji": "🔧",
+   "model": "toy-tool-set.glb",
+   "animation": "build_blocks",
+   "sound": "toy-tool-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-shopping-set",
+   "name": "Toy Shopping Set",
+   "category": "house",
+   "icon": "toy-shopping-set.svg",
+   "emoji": "🛒",
+   "model": "toy-shopping-set.glb",
+   "animation": "build_blocks",
+   "sound": "toy-shopping-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-makeup-set",
+   "name": "Toy Makeup Set",
+   "category": "house",
+   "icon": "toy-makeup-set.svg",
+   "emoji": "💄",
+   "model": "toy-makeup-set.glb",
+   "animation": "draw",
+   "sound": "toy-makeup-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-musical-instruments",
+   "name": "Toy Musical Instruments",
+   "category": "house",
+   "icon": "toy-musical-instruments.svg",
+   "emoji": "🎶",
+   "model": "toy-musical-instruments.glb",
+   "animation": "play_music",
+   "sound": "toy-musical-instruments.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-piano",
+   "name": "Toy Piano",
+   "category": "house",
+   "icon": "toy-piano.svg",
+   "emoji": "🎹",
+   "model": "toy-piano.glb",
+   "animation": "play_music",
+   "sound": "toy-piano.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-guitar",
+   "name": "Toy Guitar",
+   "category": "house",
+   "icon": "toy-guitar.svg",
+   "emoji": "🎸",
+   "model": "toy-guitar.glb",
+   "animation": "play_music",
+   "sound": "toy-guitar.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-drum",
+   "name": "Toy Drum",
+   "category": "house",
+   "icon": "toy-drum.svg",
+   "emoji": "🥁",
+   "model": "toy-drum.glb",
+   "animation": "play_music",
+   "sound": "toy-drum.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "puzzle-games",
+   "name": "Puzzle Games",
+   "category": "house",
+   "icon": "puzzle-games.svg",
+   "emoji": "🧩",
+   "model": "puzzle-games.glb",
+   "animation": "build_blocks",
+   "sound": "puzzle-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "jigsaw-puzzles",
+   "name": "Jigsaw Puzzles",
+   "category": "house",
+   "icon": "jigsaw-puzzles.svg",
+   "emoji": "🧩",
+   "model": "jigsaw-puzzles.glb",
+   "animation": "build_blocks",
+   "sound": "jigsaw-puzzles.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "rubik-s-cube",
+   "name": "Rubik's Cube",
+   "category": "house",
+   "icon": "rubik-s-cube.svg",
+   "emoji": "🧊",
+   "model": "rubik-s-cube.glb",
+   "animation": "build_blocks",
+   "sound": "rubik-s-cube.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "board-games",
+   "name": "Board Games",
+   "category": "house",
+   "icon": "board-games.svg",
+   "emoji": "🧱",
+   "model": "board-games.glb",
+   "animation": "build_blocks",
+   "sound": "board-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "ludo",
+   "name": "Ludo",
+   "category": "house",
+   "icon": "ludo.svg",
+   "emoji": "🧱",
+   "model": "ludo.glb",
+   "animation": "build_blocks",
+   "sound": "ludo.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "chess",
+   "name": "Chess",
+   "category": "house",
+   "icon": "chess.svg",
+   "emoji": "♟️",
+   "model": "chess.glb",
+   "animation": "build_blocks",
+   "sound": "chess.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "carrom",
+   "name": "Carrom",
+   "category": "house",
+   "icon": "carrom.svg",
+   "emoji": "🚗",
+   "model": "carrom.glb",
+   "animation": "build_blocks",
+   "sound": "carrom.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "playing-cards",
+   "name": "Playing Cards",
+   "category": "house",
+   "icon": "playing-cards.svg",
+   "emoji": "🃏",
+   "model": "playing-cards.glb",
+   "animation": "build_blocks",
+   "sound": "playing-cards.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "play-dough",
+   "name": "Play Dough",
+   "category": "house",
+   "icon": "play-dough.svg",
+   "emoji": "🧱",
+   "model": "play-dough.glb",
+   "animation": "build_blocks",
+   "sound": "play-dough.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "clay-set",
+   "name": "Clay Set",
+   "category": "house",
+   "icon": "clay-set.svg",
+   "emoji": "🧱",
+   "model": "clay-set.glb",
+   "animation": "build_blocks",
+   "sound": "clay-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "drawing-board",
+   "name": "Drawing Board",
+   "category": "house",
+   "icon": "drawing-board.svg",
+   "emoji": "🖍️",
+   "model": "drawing-board.glb",
+   "animation": "draw",
+   "sound": "drawing-board.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "coloring-set",
+   "name": "Coloring Set",
+   "category": "house",
+   "icon": "coloring-set.svg",
+   "emoji": "🖍️",
+   "model": "coloring-set.glb",
+   "animation": "draw",
+   "sound": "coloring-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "crayons",
+   "name": "Crayons",
+   "category": "house",
+   "icon": "crayons.svg",
+   "emoji": "🖍️",
+   "model": "crayons.glb",
+   "animation": "draw",
+   "sound": "crayons.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "color-pencils",
+   "name": "Color Pencils",
+   "category": "house",
+   "icon": "color-pencils.svg",
+   "emoji": "🖍️",
+   "model": "color-pencils.glb",
+   "animation": "draw",
+   "sound": "color-pencils.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "alphabet-learning-toys",
+   "name": "Alphabet Learning Toys",
+   "category": "house",
+   "icon": "alphabet-learning-toys.svg",
+   "emoji": "🧱",
+   "model": "alphabet-learning-toys.glb",
+   "animation": "build_blocks",
+   "sound": "alphabet-learning-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "number-learning-toys",
+   "name": "Number Learning Toys",
+   "category": "house",
+   "icon": "number-learning-toys.svg",
+   "emoji": "🧱",
+   "model": "number-learning-toys.glb",
+   "animation": "build_blocks",
+   "sound": "number-learning-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "shape-sorter",
+   "name": "Shape Sorter",
+   "category": "house",
+   "icon": "shape-sorter.svg",
+   "emoji": "🧱",
+   "model": "shape-sorter.glb",
+   "animation": "build_blocks",
+   "sound": "shape-sorter.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "educational-games",
+   "name": "Educational Games",
+   "category": "house",
+   "icon": "educational-games.svg",
+   "emoji": "🧱",
+   "model": "educational-games.glb",
+   "animation": "build_blocks",
+   "sound": "educational-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-kitchen-food-set",
+   "name": "Toy Kitchen Food Set",
+   "category": "house",
+   "icon": "toy-kitchen-food-set.svg",
+   "emoji": "🍳",
+   "model": "toy-kitchen-food-set.glb",
+   "animation": "build_blocks",
+   "sound": "toy-kitchen-food-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "animal-toys",
+   "name": "Animal Toys",
+   "category": "house",
+   "icon": "animal-toys.svg",
+   "emoji": "🦁",
+   "model": "animal-toys.glb",
+   "animation": "hug_toy",
+   "sound": "animal-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "dinosaur-toys",
+   "name": "Dinosaur Toys",
+   "category": "house",
+   "icon": "dinosaur-toys.svg",
+   "emoji": "🦖",
+   "model": "dinosaur-toys.glb",
+   "animation": "hug_toy",
+   "sound": "dinosaur-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "toy-robots",
+   "name": "Toy Robots",
+   "category": "house",
+   "icon": "toy-robots.svg",
+   "emoji": "🤖",
+   "model": "toy-robots.glb",
+   "animation": "build_blocks",
+   "sound": "toy-robots.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "finger-puppets",
+   "name": "Finger Puppets",
+   "category": "house",
+   "icon": "finger-puppets.svg",
+   "emoji": "🧦",
+   "model": "finger-puppets.glb",
+   "animation": "hug_toy",
+   "sound": "finger-puppets.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "hand-puppets",
+   "name": "Hand Puppets",
+   "category": "house",
+   "icon": "hand-puppets.svg",
+   "emoji": "🧦",
+   "model": "hand-puppets.glb",
+   "animation": "hug_toy",
+   "sound": "hand-puppets.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "yo-yo",
+   "name": "Yo-Yo",
+   "category": "house",
+   "icon": "yo-yo.svg",
+   "emoji": "🎠",
+   "model": "yo-yo.glb",
+   "animation": "spin",
+   "sound": "yo-yo.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "spinning-top",
+   "name": "Spinning Top",
+   "category": "house",
+   "icon": "spinning-top.svg",
+   "emoji": "🎠",
+   "model": "spinning-top.glb",
+   "animation": "spin",
+   "sound": "spinning-top.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "pull-back-toys",
+   "name": "Pull-Back Toys",
+   "category": "house",
+   "icon": "pull-back-toys.svg",
+   "emoji": "🧸",
+   "model": "pull-back-toys.glb",
+   "animation": "hug_toy",
+   "sound": "pull-back-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "wind-up-toys",
+   "name": "Wind-Up Toys",
+   "category": "house",
+   "icon": "wind-up-toys.svg",
+   "emoji": "🧸",
+   "model": "wind-up-toys.glb",
+   "animation": "hug_toy",
+   "sound": "wind-up-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "indoor-bowling-set",
+   "name": "Indoor Bowling Set",
+   "category": "house",
+   "icon": "indoor-bowling-set.svg",
+   "emoji": "🎳",
+   "model": "indoor-bowling-set.glb",
+   "animation": "throw",
+   "sound": "indoor-bowling-set.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor",
+    "active"
+   ]
+  },
+  {
+   "id": "ring-toss",
+   "name": "Ring Toss",
+   "category": "house",
+   "icon": "ring-toss.svg",
+   "emoji": "🎯",
+   "model": "ring-toss.glb",
+   "animation": "throw",
+   "sound": "ring-toss.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor",
+    "active"
+   ]
+  },
+  {
+   "id": "mini-basketball-hoop",
+   "name": "Mini Basketball Hoop",
+   "category": "house",
+   "icon": "mini-basketball-hoop.svg",
+   "emoji": "🏀",
+   "model": "mini-basketball-hoop.glb",
+   "animation": "throw",
+   "sound": "mini-basketball-hoop.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor",
+    "active"
+   ]
+  },
+  {
+   "id": "foam-balls",
+   "name": "Foam Balls",
+   "category": "house",
+   "icon": "foam-balls.svg",
+   "emoji": "🏀",
+   "model": "foam-balls.glb",
+   "animation": "throw",
+   "sound": "foam-balls.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor",
+    "active"
+   ]
+  },
+  {
+   "id": "kids-tent",
+   "name": "Kids' Tent / Play Tent",
+   "category": "house",
+   "icon": "kids-tent.svg",
+   "emoji": "⛺",
+   "model": "kids-tent.glb",
+   "animation": "happy_jump",
+   "sound": "kids-tent.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "indoor-tunnel",
+   "name": "Indoor Tunnel",
+   "category": "house",
+   "icon": "indoor-tunnel.svg",
+   "emoji": "🕳️",
+   "model": "indoor-tunnel.glb",
+   "animation": "crawl",
+   "sound": "indoor-tunnel.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "house-rocking-horse",
+   "name": "Rocking Horse",
+   "category": "house",
+   "icon": "house-rocking-horse.svg",
+   "emoji": "🐴",
+   "model": "house-rocking-horse.glb",
+   "animation": "rock",
+   "sound": "house-rocking-horse.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "baby-rattles",
+   "name": "Baby Rattles",
+   "category": "house",
+   "icon": "baby-rattles.svg",
+   "emoji": "🎵",
+   "model": "baby-rattles.glb",
+   "animation": "play_music",
+   "sound": "baby-rattles.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "stacking-rings",
+   "name": "Stacking Rings",
+   "category": "house",
+   "icon": "stacking-rings.svg",
+   "emoji": "🧱",
+   "model": "stacking-rings.glb",
+   "animation": "build_blocks",
+   "sound": "stacking-rings.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "baby-activity-gym",
+   "name": "Baby Activity Gym",
+   "category": "house",
+   "icon": "baby-activity-gym.svg",
+   "emoji": "🎵",
+   "model": "baby-activity-gym.glb",
+   "animation": "play_music",
+   "sound": "baby-activity-gym.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "musical-toys",
+   "name": "Musical Toys",
+   "category": "house",
+   "icon": "musical-toys.svg",
+   "emoji": "🎶",
+   "model": "musical-toys.glb",
+   "animation": "play_music",
+   "sound": "musical-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "remote-control-toys",
+   "name": "Remote Control Toys",
+   "category": "house",
+   "icon": "remote-control-toys.svg",
+   "emoji": "🧸",
+   "model": "remote-control-toys.glb",
+   "animation": "hug_toy",
+   "sound": "remote-control-toys.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "indoor"
+   ]
+  },
+  {
+   "id": "ball-game",
+   "name": "Ball Game",
+   "category": "farm",
+   "icon": "ball-game.svg",
+   "emoji": "🏀",
+   "model": "ball-game.glb",
+   "animation": "throw",
+   "sound": "ball-game.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "cricket",
+   "name": "Cricket",
+   "category": "farm",
+   "icon": "cricket.svg",
+   "emoji": "🏏",
+   "model": "cricket.glb",
+   "animation": "bat_ball",
+   "sound": "cricket.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "farm-football",
+   "name": "Football",
+   "category": "farm",
+   "icon": "farm-football.svg",
+   "emoji": "⚽",
+   "model": "farm-football.glb",
+   "animation": "kick_ball",
+   "sound": "farm-football.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "badminton",
+   "name": "Badminton",
+   "category": "farm",
+   "icon": "badminton.svg",
+   "emoji": "🏸",
+   "model": "badminton.glb",
+   "animation": "bat_ball",
+   "sound": "badminton.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "volleyball",
+   "name": "Volleyball",
+   "category": "farm",
+   "icon": "volleyball.svg",
+   "emoji": "🏐",
+   "model": "volleyball.glb",
+   "animation": "throw",
+   "sound": "volleyball.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "running-games",
+   "name": "Running Games",
+   "category": "farm",
+   "icon": "running-games.svg",
+   "emoji": "🏃",
+   "model": "running-games.glb",
+   "animation": "run",
+   "sound": "running-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "hide-and-seek",
+   "name": "Hide and Seek",
+   "category": "farm",
+   "icon": "hide-and-seek.svg",
+   "emoji": "🏃",
+   "model": "hide-and-seek.glb",
+   "animation": "run",
+   "sound": "hide-and-seek.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "rope-skipping",
+   "name": "Rope Skipping",
+   "category": "farm",
+   "icon": "rope-skipping.svg",
+   "emoji": "🤾",
+   "model": "rope-skipping.glb",
+   "animation": "jump",
+   "sound": "rope-skipping.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "lagori",
+   "name": "Lagori / Seven Stones",
+   "category": "farm",
+   "icon": "lagori.svg",
+   "emoji": "🏏",
+   "model": "lagori.glb",
+   "animation": "bat_ball",
+   "sound": "lagori.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "kabaddi",
+   "name": "Kabaddi",
+   "category": "farm",
+   "icon": "kabaddi.svg",
+   "emoji": "🤼",
+   "model": "kabaddi.glb",
+   "animation": "run",
+   "sound": "kabaddi.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "kho-kho",
+   "name": "Kho-Kho",
+   "category": "farm",
+   "icon": "kho-kho.svg",
+   "emoji": "🏃",
+   "model": "kho-kho.glb",
+   "animation": "run",
+   "sound": "kho-kho.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "farm-frisbee",
+   "name": "Frisbee",
+   "category": "farm",
+   "icon": "farm-frisbee.svg",
+   "emoji": "🥏",
+   "model": "farm-frisbee.glb",
+   "animation": "throw",
+   "sound": "farm-frisbee.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "kite-flying",
+   "name": "Kite Flying",
+   "category": "farm",
+   "icon": "kite-flying.svg",
+   "emoji": "🪁",
+   "model": "kite-flying.glb",
+   "animation": "throw",
+   "sound": "kite-flying.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "farm-ring-toss",
+   "name": "Ring Toss",
+   "category": "farm",
+   "icon": "farm-ring-toss.svg",
+   "emoji": "🎯",
+   "model": "farm-ring-toss.glb",
+   "animation": "throw",
+   "sound": "farm-ring-toss.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "bucket-ball",
+   "name": "Bucket Ball",
+   "category": "farm",
+   "icon": "bucket-ball.svg",
+   "emoji": "🏀",
+   "model": "bucket-ball.glb",
+   "animation": "throw",
+   "sound": "bucket-ball.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "bubble-play",
+   "name": "Bubble Play",
+   "category": "farm",
+   "icon": "bubble-play.svg",
+   "emoji": "🫧",
+   "model": "bubble-play.glb",
+   "animation": "throw",
+   "sound": "bubble-play.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "cycling",
+   "name": "Cycling",
+   "category": "farm",
+   "icon": "cycling.svg",
+   "emoji": "🚴",
+   "model": "cycling.glb",
+   "animation": "ride",
+   "sound": "cycling.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "scooter-riding",
+   "name": "Scooter Riding",
+   "category": "farm",
+   "icon": "scooter-riding.svg",
+   "emoji": "🛴",
+   "model": "scooter-riding.glb",
+   "animation": "ride",
+   "sound": "scooter-riding.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "mud-play",
+   "name": "Mud Play",
+   "category": "farm",
+   "icon": "mud-play.svg",
+   "emoji": "🟤",
+   "model": "mud-play.glb",
+   "animation": "dig_sand",
+   "sound": "mud-play.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land"
+   ]
+  },
+  {
+   "id": "sand-play",
+   "name": "Sand Play",
+   "category": "farm",
+   "icon": "sand-play.svg",
+   "emoji": "🏖️",
+   "model": "sand-play.glb",
+   "animation": "dig_sand",
+   "sound": "sand-play.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land"
+   ]
+  },
+  {
+   "id": "making-mud-houses",
+   "name": "Making Mud Houses",
+   "category": "farm",
+   "icon": "making-mud-houses.svg",
+   "emoji": "🟤",
+   "model": "making-mud-houses.glb",
+   "animation": "dig_sand",
+   "sound": "making-mud-houses.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land"
+   ]
+  },
+  {
+   "id": "tree-shade-games",
+   "name": "Tree Shade Games",
+   "category": "farm",
+   "icon": "tree-shade-games.svg",
+   "emoji": "🏃",
+   "model": "tree-shade-games.glb",
+   "animation": "run",
+   "sound": "tree-shade-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "tug-of-war",
+   "name": "Tug of War",
+   "category": "farm",
+   "icon": "tug-of-war.svg",
+   "emoji": "🪢",
+   "model": "tug-of-war.glb",
+   "animation": "run",
+   "sound": "tug-of-war.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "treasure-hunt",
+   "name": "Treasure Hunt",
+   "category": "farm",
+   "icon": "treasure-hunt.svg",
+   "emoji": "🗺️",
+   "model": "treasure-hunt.glb",
+   "animation": "throw",
+   "sound": "treasure-hunt.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "nature-hunt",
+   "name": "Nature Hunt",
+   "category": "farm",
+   "icon": "nature-hunt.svg",
+   "emoji": "🏀",
+   "model": "nature-hunt.glb",
+   "animation": "throw",
+   "sound": "nature-hunt.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "stone-games",
+   "name": "Stone Games",
+   "category": "farm",
+   "icon": "stone-games.svg",
+   "emoji": "🏏",
+   "model": "stone-games.glb",
+   "animation": "bat_ball",
+   "sound": "stone-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "outdoor-swing",
+   "name": "Outdoor Swing",
+   "category": "farm",
+   "icon": "outdoor-swing.svg",
+   "emoji": "🪢",
+   "model": "outdoor-swing.glb",
+   "animation": "swing",
+   "sound": "outdoor-swing.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "open-land"
+   ]
+  },
+  {
+   "id": "farm-see-saw",
+   "name": "See-Saw",
+   "category": "farm",
+   "icon": "farm-see-saw.svg",
+   "emoji": "⚖️",
+   "model": "farm-see-saw.glb",
+   "animation": "seesaw",
+   "sound": "farm-see-saw.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "outdoor",
+    "open-land"
+   ]
+  },
+  {
+   "id": "outdoor-slide",
+   "name": "Outdoor Slide",
+   "category": "farm",
+   "icon": "outdoor-slide.svg",
+   "emoji": "🛝",
+   "model": "outdoor-slide.glb",
+   "animation": "slide",
+   "sound": "outdoor-slide.mp3",
+   "dollAnchor": "top",
+   "tags": [
+    "outdoor",
+    "open-land"
+   ]
+  },
+  {
+   "id": "climbing-games",
+   "name": "Climbing Games",
+   "category": "farm",
+   "icon": "climbing-games.svg",
+   "emoji": "🧗",
+   "model": "climbing-games.glb",
+   "animation": "climb",
+   "sound": "climbing-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "outdoor",
+    "open-land",
+    "active"
+   ]
+  },
+  {
+   "id": "blackboard-writing",
+   "name": "Blackboard Writing",
+   "category": "school",
+   "icon": "blackboard-writing.svg",
+   "emoji": "🧑‍🏫",
+   "model": "blackboard-writing.glb",
+   "animation": "write",
+   "sound": "blackboard-writing.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "reading-books",
+   "name": "Reading Books",
+   "category": "school",
+   "icon": "reading-books.svg",
+   "emoji": "📖",
+   "model": "reading-books.glb",
+   "animation": "read",
+   "sound": "reading-books.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "alphabet-blocks",
+   "name": "Alphabet Blocks",
+   "category": "school",
+   "icon": "alphabet-blocks.svg",
+   "emoji": "🧱",
+   "model": "alphabet-blocks.glb",
+   "animation": "build_blocks",
+   "sound": "alphabet-blocks.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "abacus",
+   "name": "Abacus",
+   "category": "school",
+   "icon": "abacus.svg",
+   "emoji": "🧮",
+   "model": "abacus.glb",
+   "animation": "build_blocks",
+   "sound": "abacus.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "drawing-class",
+   "name": "Drawing Class",
+   "category": "school",
+   "icon": "drawing-class.svg",
+   "emoji": "🖍️",
+   "model": "drawing-class.glb",
+   "animation": "draw",
+   "sound": "drawing-class.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "painting-class",
+   "name": "Painting Class",
+   "category": "school",
+   "icon": "painting-class.svg",
+   "emoji": "🎨",
+   "model": "painting-class.glb",
+   "animation": "draw",
+   "sound": "painting-class.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "singing-class",
+   "name": "Singing Class",
+   "category": "school",
+   "icon": "singing-class.svg",
+   "emoji": "🎵",
+   "model": "singing-class.glb",
+   "animation": "play_music",
+   "sound": "singing-class.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "dance-class",
+   "name": "Dance Class",
+   "category": "school",
+   "icon": "dance-class.svg",
+   "emoji": "💃",
+   "model": "dance-class.glb",
+   "animation": "dance",
+   "sound": "dance-class.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "music-time",
+   "name": "Music Time",
+   "category": "school",
+   "icon": "music-time.svg",
+   "emoji": "🎶",
+   "model": "music-time.glb",
+   "animation": "play_music",
+   "sound": "music-time.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "story-time",
+   "name": "Story Time",
+   "category": "school",
+   "icon": "story-time.svg",
+   "emoji": "📚",
+   "model": "story-time.glb",
+   "animation": "read",
+   "sound": "story-time.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "library-corner",
+   "name": "Library Corner",
+   "category": "school",
+   "icon": "library-corner.svg",
+   "emoji": "📚",
+   "model": "library-corner.glb",
+   "animation": "read",
+   "sound": "library-corner.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "show-and-tell",
+   "name": "Show and Tell",
+   "category": "school",
+   "icon": "show-and-tell.svg",
+   "emoji": "📚",
+   "model": "show-and-tell.glb",
+   "animation": "read",
+   "sound": "show-and-tell.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "counting-beads",
+   "name": "Counting Beads",
+   "category": "school",
+   "icon": "counting-beads.svg",
+   "emoji": "🧱",
+   "model": "counting-beads.glb",
+   "animation": "build_blocks",
+   "sound": "counting-beads.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "number-chart",
+   "name": "Number Chart",
+   "category": "school",
+   "icon": "number-chart.svg",
+   "emoji": "🧱",
+   "model": "number-chart.glb",
+   "animation": "build_blocks",
+   "sound": "number-chart.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "globe-spinning",
+   "name": "Globe Spinning",
+   "category": "school",
+   "icon": "globe-spinning.svg",
+   "emoji": "🌍",
+   "model": "globe-spinning.glb",
+   "animation": "spin",
+   "sound": "globe-spinning.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "magnifying-glass-hunt",
+   "name": "Magnifying Glass Hunt",
+   "category": "school",
+   "icon": "magnifying-glass-hunt.svg",
+   "emoji": "🔍",
+   "model": "magnifying-glass-hunt.glb",
+   "animation": "throw",
+   "sound": "magnifying-glass-hunt.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning",
+    "active"
+   ]
+  },
+  {
+   "id": "plant-a-sapling",
+   "name": "Plant a Sapling",
+   "category": "school",
+   "icon": "plant-a-sapling.svg",
+   "emoji": "🌱",
+   "model": "plant-a-sapling.glb",
+   "animation": "dig_sand",
+   "sound": "plant-a-sapling.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "clay-modelling",
+   "name": "Clay Modelling",
+   "category": "school",
+   "icon": "clay-modelling.svg",
+   "emoji": "🧱",
+   "model": "clay-modelling.glb",
+   "animation": "build_blocks",
+   "sound": "clay-modelling.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "paper-craft",
+   "name": "Paper Craft",
+   "category": "school",
+   "icon": "paper-craft.svg",
+   "emoji": "🧱",
+   "model": "paper-craft.glb",
+   "animation": "build_blocks",
+   "sound": "paper-craft.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "paper-boat-folding",
+   "name": "Paper Boat Folding",
+   "category": "school",
+   "icon": "paper-boat-folding.svg",
+   "emoji": "🧱",
+   "model": "paper-boat-folding.glb",
+   "animation": "build_blocks",
+   "sound": "paper-boat-folding.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "puzzle-corner",
+   "name": "Puzzle Corner",
+   "category": "school",
+   "icon": "puzzle-corner.svg",
+   "emoji": "🧩",
+   "model": "puzzle-corner.glb",
+   "animation": "build_blocks",
+   "sound": "puzzle-corner.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "morning-assembly",
+   "name": "Morning Assembly",
+   "category": "school",
+   "icon": "morning-assembly.svg",
+   "emoji": "💃",
+   "model": "morning-assembly.glb",
+   "animation": "dance",
+   "sound": "morning-assembly.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "lunch-box-time",
+   "name": "Lunch Box Time",
+   "category": "school",
+   "icon": "lunch-box-time.svg",
+   "emoji": "🍱",
+   "model": "lunch-box-time.glb",
+   "animation": "run",
+   "sound": "lunch-box-time.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning",
+    "active"
+   ]
+  },
+  {
+   "id": "water-bottle-break",
+   "name": "Water Bottle Break",
+   "category": "school",
+   "icon": "water-bottle-break.svg",
+   "emoji": "💦",
+   "model": "water-bottle-break.glb",
+   "animation": "run",
+   "sound": "water-bottle-break.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning",
+    "active"
+   ]
+  },
+  {
+   "id": "sports-day-race",
+   "name": "Sports Day Race",
+   "category": "school",
+   "icon": "sports-day-race.svg",
+   "emoji": "🏃",
+   "model": "sports-day-race.glb",
+   "animation": "run",
+   "sound": "sports-day-race.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning",
+    "active"
+   ]
+  },
+  {
+   "id": "playground-games",
+   "name": "Playground Games",
+   "category": "school",
+   "icon": "playground-games.svg",
+   "emoji": "🏃",
+   "model": "playground-games.glb",
+   "animation": "run",
+   "sound": "playground-games.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning",
+    "active"
+   ]
+  },
+  {
+   "id": "playground-swing",
+   "name": "Playground Swing",
+   "category": "school",
+   "icon": "playground-swing.svg",
+   "emoji": "🪢",
+   "model": "playground-swing.glb",
+   "animation": "swing",
+   "sound": "playground-swing.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "playground-slide",
+   "name": "Playground Slide",
+   "category": "school",
+   "icon": "playground-slide.svg",
+   "emoji": "🛝",
+   "model": "playground-slide.glb",
+   "animation": "slide",
+   "sound": "playground-slide.mp3",
+   "dollAnchor": "top",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "school-seesaw",
+   "name": "School Seesaw",
+   "category": "school",
+   "icon": "school-seesaw.svg",
+   "emoji": "⚖️",
+   "model": "school-seesaw.glb",
+   "animation": "seesaw",
+   "sound": "school-seesaw.mp3",
+   "dollAnchor": "seat",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "id": "skipping-in-playground",
+   "name": "Skipping in Playground",
+   "category": "school",
+   "icon": "skipping-in-playground.svg",
+   "emoji": "🤾",
+   "model": "skipping-in-playground.glb",
+   "animation": "jump",
+   "sound": "skipping-in-playground.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "learning",
+    "active"
+   ]
+  },
+  {
+   "id": "ringing-the-bell",
+   "name": "Ringing the Bell",
+   "category": "temple",
+   "icon": "ringing-the-bell.svg",
+   "emoji": "🔔",
+   "model": "ringing-the-bell.glb",
+   "animation": "ring_bell",
+   "sound": "ringing-the-bell.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "lighting-a-diya",
+   "name": "Lighting a Diya",
+   "category": "temple",
+   "icon": "lighting-a-diya.svg",
+   "emoji": "🪔",
+   "model": "lighting-a-diya.glb",
+   "animation": "pray",
+   "sound": "lighting-a-diya.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "offering-flowers",
+   "name": "Offering Flowers",
+   "category": "temple",
+   "icon": "offering-flowers.svg",
+   "emoji": "🌸",
+   "model": "offering-flowers.glb",
+   "animation": "pray",
+   "sound": "offering-flowers.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "aarti",
+   "name": "Aarti",
+   "category": "temple",
+   "icon": "aarti.svg",
+   "emoji": "🙏",
+   "model": "aarti.glb",
+   "animation": "pray",
+   "sound": "aarti.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "folded-hands-prayer",
+   "name": "Folded Hands Prayer",
+   "category": "temple",
+   "icon": "folded-hands-prayer.svg",
+   "emoji": "🙏",
+   "model": "folded-hands-prayer.glb",
+   "animation": "pray",
+   "sound": "folded-hands-prayer.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "making-rangoli",
+   "name": "Making Rangoli",
+   "category": "temple",
+   "icon": "making-rangoli.svg",
+   "emoji": "🌈",
+   "model": "making-rangoli.glb",
+   "animation": "build_blocks",
+   "sound": "making-rangoli.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "prasad-plate",
+   "name": "Prasad Plate",
+   "category": "temple",
+   "icon": "prasad-plate.svg",
+   "emoji": "🧱",
+   "model": "prasad-plate.glb",
+   "animation": "build_blocks",
+   "sound": "prasad-plate.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "temple-garden",
+   "name": "Temple Garden",
+   "category": "temple",
+   "icon": "temple-garden.svg",
+   "emoji": "🌳",
+   "model": "temple-garden.glb",
+   "animation": "dig_sand",
+   "sound": "temple-garden.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "making-a-flower-garland",
+   "name": "Making a Flower Garland",
+   "category": "temple",
+   "icon": "making-a-flower-garland.svg",
+   "emoji": "🌸",
+   "model": "making-a-flower-garland.glb",
+   "animation": "build_blocks",
+   "sound": "making-a-flower-garland.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "watering-the-tulsi-plant",
+   "name": "Watering the Tulsi Plant",
+   "category": "temple",
+   "icon": "watering-the-tulsi-plant.svg",
+   "emoji": "💦",
+   "model": "watering-the-tulsi-plant.glb",
+   "animation": "run",
+   "sound": "watering-the-tulsi-plant.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm",
+    "active"
+   ]
+  },
+  {
+   "id": "walking-around-the-temple",
+   "name": "Walking Around the Temple",
+   "category": "temple",
+   "icon": "walking-around-the-temple.svg",
+   "emoji": "🏃",
+   "model": "walking-around-the-temple.glb",
+   "animation": "run",
+   "sound": "walking-around-the-temple.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm",
+    "active"
+   ]
+  },
+  {
+   "id": "listening-to-bhajans",
+   "name": "Listening to Bhajans",
+   "category": "temple",
+   "icon": "listening-to-bhajans.svg",
+   "emoji": "🎵",
+   "model": "listening-to-bhajans.glb",
+   "animation": "play_music",
+   "sound": "listening-to-bhajans.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "playing-small-cymbals",
+   "name": "Playing Small Cymbals",
+   "category": "temple",
+   "icon": "playing-small-cymbals.svg",
+   "emoji": "🎵",
+   "model": "playing-small-cymbals.glb",
+   "animation": "play_music",
+   "sound": "playing-small-cymbals.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "offering-a-coconut",
+   "name": "Offering a Coconut",
+   "category": "temple",
+   "icon": "offering-a-coconut.svg",
+   "emoji": "🥥",
+   "model": "offering-a-coconut.glb",
+   "animation": "throw",
+   "sound": "offering-a-coconut.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm",
+    "active"
+   ]
+  },
+  {
+   "id": "sitting-quietly",
+   "name": "Sitting Quietly",
+   "category": "temple",
+   "icon": "sitting-quietly.svg",
+   "emoji": "🙏",
+   "model": "sitting-quietly.glb",
+   "animation": "pray",
+   "sound": "sitting-quietly.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "drawing-kolam",
+   "name": "Drawing Kolam",
+   "category": "temple",
+   "icon": "drawing-kolam.svg",
+   "emoji": "🧱",
+   "model": "drawing-kolam.glb",
+   "animation": "build_blocks",
+   "sound": "drawing-kolam.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "feeding-the-birds",
+   "name": "Feeding the Birds",
+   "category": "temple",
+   "icon": "feeding-the-birds.svg",
+   "emoji": "🐦",
+   "model": "feeding-the-birds.glb",
+   "animation": "throw",
+   "sound": "feeding-the-birds.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm",
+    "active"
+   ]
+  },
+  {
+   "id": "lighting-incense",
+   "name": "Lighting Incense",
+   "category": "temple",
+   "icon": "lighting-incense.svg",
+   "emoji": "🪔",
+   "model": "lighting-incense.glb",
+   "animation": "pray",
+   "sound": "lighting-incense.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "festival-lights",
+   "name": "Festival Lights",
+   "category": "temple",
+   "icon": "festival-lights.svg",
+   "emoji": "💃",
+   "model": "festival-lights.glb",
+   "animation": "dance",
+   "sound": "festival-lights.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  },
+  {
+   "id": "helping-with-prasad",
+   "name": "Helping with Prasad",
+   "category": "temple",
+   "icon": "helping-with-prasad.svg",
+   "emoji": "🧱",
+   "model": "helping-with-prasad.glb",
+   "animation": "build_blocks",
+   "sound": "helping-with-prasad.mp3",
+   "dollAnchor": "front",
+   "tags": [
+    "respectful",
+    "calm"
+   ]
+  }
+ ]
+}
